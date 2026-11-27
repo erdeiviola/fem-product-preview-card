@@ -4,7 +4,8 @@
 
 body{
     background-color: hsl(30, 38%, 92%);
-    margin: 120px auto;
+    margin: auto;
+    padding-top:20px;
 }
 
 main{
@@ -122,11 +123,18 @@ button img{
    
 }
 
-button:hover{
+button:hover, :focus-visible{
+    color:lightgreen;
     cursor:pointer;
+    
 }
 
+
 @media screen and (min-width: 48rem){
+
+    body{
+        padding-top:120px;
+    }
     main {
         flex-direction: row;
         max-width: 600px;
